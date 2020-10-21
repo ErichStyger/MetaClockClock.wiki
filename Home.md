@@ -38,8 +38,10 @@ Configure the SEGGER RTT connection as below:
   - **LPC845M301** for LPC845 based boards (both master and clock boards)
   - **MK02FN128XXX12** or **MK02FN64XXX12** for Kinetis K02 based boards
   - **MK22FN512XXX12** for tinyK22 based master board
+  
 [[/images/RTT_Connection_Settings.png|RTT connection settings]]
 - Sending: Send on Enter
+
 [[/images/RTT_Send_Settings.png|RTT sending settings]]
 
 # Shell
