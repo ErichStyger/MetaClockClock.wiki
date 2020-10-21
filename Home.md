@@ -70,7 +70,7 @@ Each board needs a unique address. The currently assigned address is displayed w
 
 The `rs` module offers the `rs addr` command to set the address, e.g. with `rs addr 0x62`.
 
-[[/images/RTT_Matrix_rs_help.png|RTT rs help]]
+[[/images/RTT_rs_help.png|RTT rs help]]
 
 The address gets permanently stored in the non-volatile memory (FLASH). Use `nvmc status` to show the currently stored values.
 
