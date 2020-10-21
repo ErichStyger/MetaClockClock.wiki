@@ -47,8 +47,14 @@ Configure the SEGGER RTT connection as below:
 # Shell
 Using the SEGGER RTT it is possible to communicate with each board locally using an attached SEGGER J-Link.
 Connect to the board using the SEGGER RTT Viewer and client and type `help` to get a list of available commands.
+
+[[/images/RTT_Help_Output.png|RTT Help Output]]
+
 Type `status` to list the status for each module.
 Each module commands can have the module name pre-fix. For example `matrix help` lists the commands for the matrix module.
+
+[[/images/RTT_Matrix_Help_Output.png|RTT matrix help Output]]
+
 
 # Configuration
 Each project has a 'platform.h' which is used to configure the project.
@@ -57,9 +63,32 @@ Each project has a 'platform.h' which is used to configure the project.
 - The master board and each clock board has a unique RS-485 address. 
 The addresses based on the matrix configuration are in `ClockCommon/matrixconfig.h`.
 
+# RS-485 Address
+Each board needs a unique address. The currently assigned address is displayed with `rs status`.
+
+[[/images/RTT_rs_status.png|RTT rs status]]
+
+The `rs` module offers the `rs addr` command to set the address, e.g. with `rs addr 0x62`.
+
+[[/images/RTT_Matrix_rs_help.png|RTT rs help]]
+
+The address gets permanently stored in the non-volatile memory (FLASH). Use `nvmc status` to show the currently stored values.
+
+# Testing Motors
+For new boards it make sense to test if the motors are working properly. Do this for each motor.
+- Make sure that the motors are powered if having a motor on/off switch (present on the K02 clock boards) with `matrix motor on`.
+- Move a motor for example with the `matrix r` relative move command. The command uses a coordinate system (x, y, z) for each motor. For example `matrix r 0 0 0 90 2 sh` moves the motor at coordinate (0,0,0) (first motor, top hand) by 90 degrees with a delay of 0 and `sh` acceleration mode.
+- Test each motor (by default motors are organized in x direction), so the LPC845 4-clock board has following coordinates:
+  - Motor 0: `0 0 0`, `0 0 1`
+  - Motor 1: `1 0 0`, `1 0 1`
+  - Motor 2: `2 0 0`, `2 0 1`
+  - Motor 3: `3 0 0`, `3 0 1`
+
 # Calibrating Clock Hands
 The software has a way to find and calibrate the 12-o-clock position. For this the hall sensors and magnets on each hand are used.
 - Move the hands by hand to the 12-o-clock position.
 - Execute the following command in the RTT/Shell:
 `matrix offs 12`
 - This moves both hands counter-clockwise to the magnet position, stores the offset in flash and then moves the hands back to the 12-o-clock position
+
+The offsets gets permanently stored in the non-volatile memory (FLASH). Use `nvmc status` to show the currently stored values.
