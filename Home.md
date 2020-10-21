@@ -105,6 +105,6 @@ The offsets gets permanently stored in the non-volatile memory (FLASH). Use `nvm
 # LPC845-BRK Master
 The LPC845-BRK offers a serial connection to the board. Use a terminal program (e.g. Termite or PutTTY) and connect to the board using 115200 baud with the correct COM port on your system.
 
-[[/images/LPC845-BRK_Master_Terminal.png|Termite Terminal Connection to the LPC845-BRK Master board])
+[[/images/LPC845-BRK_Master_Terminal.png|Termite Terminal Connection to the LPC845-BRK Master board]]
 
 Use the `McuTimeDate` commands to set the RTC (Real-Time Clock).
