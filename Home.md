@@ -74,6 +74,14 @@ The `rs` module offers the `rs addr` command to set the address, e.g. with `rs a
 
 The address gets permanently stored in the non-volatile memory (FLASH). Use `nvmc status` to show the currently stored values.
 
+The address `0x0` is reserved as broadcast address and shall not be used on any board. The master board usually has the address `0x1`.
+
+# RS-485 Communication
+Using `rs sendcmd` it is possible to send commands from one board to another. In the example below the `rs help` and `rs status` status commands to the board with the address `0x62`.
+
+[[/images/RS485_sending_commands.png|Sending RS-485 commands]]
+
+
 # Testing Motors
 For new boards it make sense to test if the motors are working properly. Do this for each motor.
 - Make sure that the motors are powered if having a motor on/off switch (present on the K02 clock boards) with `matrix motor on`.
@@ -92,3 +100,11 @@ The software has a way to find and calibrate the 12-o-clock position. For this t
 - This moves both hands counter-clockwise to the magnet position, stores the offset in flash and then moves the hands back to the 12-o-clock position
 
 The offsets gets permanently stored in the non-volatile memory (FLASH). Use `nvmc status` to show the currently stored values.
+
+
+# LPC845-BRK Master
+The LPC845-BRK offers a serial connection to the board. Use a terminal program (e.g. Termite or PutTTY) and connect to the board using 115200 baud with the correct COM port on your system.
+
+[[/images/LPC845-BRK_Master_Terminal.png|Termite Terminal Connection to the LPC845-BRK Master board])
+
+Use the `McuTimeDate` commands to set the RTC (Real-Time Clock).
