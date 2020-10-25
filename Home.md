@@ -1,5 +1,5 @@
 Welcome to the MetaClockClock wiki!
-[SEGGER RTT Settings](#-segger-rtt-settings)
+[SEGGER RTT Settings](#segger-rtt-settings)
 
 # Articles and Videos
 To get familiar with the project, have a look at the articles and videos below:
