@@ -102,6 +102,18 @@ The software has a way to find and calibrate the 12-o-clock position. For this t
 The offsets gets permanently stored in the non-volatile memory (FLASH). Use `nvmc status` to show the currently stored values.
 
 
+# NVMC Configuration
+Each project/board has a NVMC (non-volatile memory configuration) in FLASH. This area is located at the end of the FLASH area and is not overwritten if you flash a new firmware.
+The flash area has a version number. The ability to migrate the configuration area from an old version to a new version is currently not implemented.
+So you have to migrate the data from an earlier version the following way:
+- display the current values with
+`nvmc status`
+- initialize the area:
+`nvmc init`
+- then set again the old values using the `nvmc` or ohter commands, e.g.
+`rs addr 0x12`
+
+
 # LPC845-BRK Master
 The LPC845-BRK offers a serial connection to the board. Use a terminal program (e.g. Termite or PutTTY) and connect to the board using 115200 baud with the correct COM port on your system.
 
