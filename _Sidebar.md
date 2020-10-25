@@ -1,9 +1,10 @@
 Table of Content
-
-[Articles and Videos](#-articles-and-videos)
-
-[Firmware Projects](#-firmware-projects)
-
-[SEGGER RTT Settings](#-segger-rtt-settings)
-
-[Shell](#-shell)
+- [Articles and Videos](#articles-and-videos)
+- [Firmware Projects](#firmware-projects)
+- [SEGGER RTT Settings](#segger-rtt-settings)
+- [Shell](#shell)
+- [Configuration](#configuration)
+- [RS-485 Address](#rs-485-address)
+- [RS-485 Communication](#rs-485-communication)
+- [Testing Motors](#testing-motors)
+- [NVMC Configuration](#nvmc-configuration)
