@@ -1,5 +1,9 @@
 Welcome to the MetaClockClock wiki!
 
+A MetaClockClock is a set of individual analog 'clocks' which use their hands to display information or interesting animation patterns.
+The clock units can be freely arranged and combined for smaller or larger installation.
+[[/images/Temperature.jpg|Temperature display]]
+
 # Articles and Videos
 To get familiar with the project, have a look at the articles and videos below:
 - [“60 Billion Lights”: 2400 RGB LEDs and 120 Stepper Motors hiding behind Canvas Art](https://mcuoneclipse.com/2020/05/24/60-billion-lights-2400-rgb-leds-and-120-stepper-motors-hiding-behind-canvas-art/)
