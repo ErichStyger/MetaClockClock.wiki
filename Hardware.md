@@ -6,7 +6,11 @@ The hardware is available in shared projects on PCBWay including the BOM, so you
 - [MotorBoard](https://www.pcbway.com/project/shareproject/MetaClockClock_Motor_Board__Satellite_.html)
 - [LED Ring Board](https://www.pcbway.com/project/shareproject/MetaClockClock_LED_Ring.html)
 - [Master tinyK22 Board](https://www.pcbway.com/project/shareproject/MetaClockClock_Master_tinyK22.html)
-- [tinyK22 Board](https://www.pcbway.com/project/shareproject/TinyK22_V1_3.html), BOM and ordering instruction on [[https://github.com/ErichStyger/mcuoneclipse/tree/master/tinyK22/V1.3|GitHub]]
+- [tinyK22 Board](https://www.pcbway.com/project/shareproject/TinyK22_V1_3.html), BOM and ordering instruction on [GitHub](https://github.com/ErichStyger/mcuoneclipse/tree/master/tinyK22/V1.3).
+
+# Master
+You need a master to control all the clocks. It is possible to use the NXP LPC845-BRK with breadboard components, but this one will quickly run out of FLASH and RAM.
+The tinyK22 Master board is recommended as it has more FLASH and RAM. It is compatible with the NXP FRDM-K22F Board.
 
 # Buttons
 There is optional support for push buttons. This allows to configure the system without USB or wireless connction.
@@ -36,15 +40,15 @@ The switch is used to set the time on the clock:
 - `LFT': move cursor to the digit on the left, will wrap-around
 - `RHT`: move cursor to the digit on the right, will wrap-around
 - `UP`: increase digit
-- `DWN': decrease digit
+- `DWN`: decrease digit
 - `MID`: no functionality
-- `SET': store time and enable clock
+- `SET`: store time and enable clock
 
 # Realtime Clock Breakout Board
 To keep the time/date a battery buffered RTC breakout board can be used.
 [[/images/RTC.png|RTC Breakout Board]]
 
 # RS-485 Breakout
-The Sparkfun RS-485 Breakout board needs to be modified with resitors, see [Behind the Canvas: Making of “60 Billion Lights](https://mcuoneclipse.com/2020/06/07/behind-the-canvas-making-of-60-billion-lights/)
+The Sparkfun RS-485 Breakout board needs to be modified with resitors, see [Behind the Canvas: Making of “60 Billion Lights](https://mcuoneclipse.com/2020/06/07/behind-the-canvas-making-of-60-billion-lights/).
 [[https://mcuoneclipse.files.wordpress.com/2019/12/sparkfun-rs-485-breakout-board-with-pull-up-and-pull-down.png|RS-485 Breakout Board]]
 
