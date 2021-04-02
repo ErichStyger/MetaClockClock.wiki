@@ -40,3 +40,11 @@ The switch is used to set the time on the clock:
 - `MID`: no functionality
 - `SET': store time and enable clock
 
+# Realtime Clock Breakout Board
+To keep the time/date a battery buffered RTC breakout board can be used.
+[[/images/RTC.png|RTC Breakout Board]]
+
+# RS-485 Breakout
+The Sparkfun RS-485 Breakout board needs to be modified with resitors, see [Behind the Canvas: Making of “60 Billion Lights](https://mcuoneclipse.com/2020/06/07/behind-the-canvas-making-of-60-billion-lights/)
+[[https://mcuoneclipse.files.wordpress.com/2019/12/sparkfun-rs-485-breakout-board-with-pull-up-and-pull-down.png|RS-485 Breakout Board]]
+
