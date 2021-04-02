@@ -4,7 +4,7 @@ A MetaClockClock is a set of individual analog 'clocks' which use their hands to
 The clock units can be freely arranged and combined for smaller or larger installation.
 [[/images/Temperature.jpg|Temperature display]]
 
-For the hardware details, see [Hardware page](Hardware.md).
+For the hardware details, see [Hardware page](Hardware).
 
 # Articles and Videos
 To get familiar with the project, have a look at the articles and videos below:
