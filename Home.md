@@ -10,7 +10,10 @@ For the hardware details, see [Hardware page](Hardware).
 To get familiar with the project, have a look at the articles and videos below:
 - [“60 Billion Lights”: 2400 RGB LEDs and 120 Stepper Motors hiding behind Canvas Art](https://mcuoneclipse.com/2020/05/24/60-billion-lights-2400-rgb-leds-and-120-stepper-motors-hiding-behind-canvas-art/)
 - [Behind the Canvas: Making of “60 Billion Lights”](https://mcuoneclipse.com/2020/06/07/behind-the-canvas-making-of-60-billion-lights/)
-- [New Version](https://mcuoneclipse.com/2020/07/19/new-version/)
+- [New (round) Version](https://mcuoneclipse.com/2020/07/19/new-version/)
+- [New MetaClockClock V3 finished with 60 Clocks](https://mcuoneclipse.com/2020/12/26/new-metaclockclock-v3-finished-with-60-clocks/)
+- [MetaClockClock V4 for the Year 2021](https://mcuoneclipse.com/2021/01/01/metaclockclock-v4-for-the-year-2021/)
+- [MetaClockClock Build Instructions](https://mcuoneclipse.com/2021/03/13/metaclockclock-build-instructions/)
 
 
 # Firmware Projects
