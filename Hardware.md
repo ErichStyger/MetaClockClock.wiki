@@ -32,11 +32,11 @@ Below is the default connection of the pins. See the file `buttons_config.h` for
 [[/images/NavSwitchLPC845Connection.png|7-Way Navigation Switch connection to LPC845-BRK]]
 
 The switch is used to set the time on the clock:
-- `RST`: enter change mode. Cursor is on the minute (right-most digit)
+- `RST`: enter change mode and disables clock. Cursor is on the minute (right-most digit)
 - `LFT': move cursor to the digit on the left, will wrap-around
 - `RHT`: move cursor to the digit on the right, will wrap-around
 - `UP`: increase digit
 - `DWN': decrease digit
 - `MID`: no functionality
-- `SET': store time
+- `SET': store time and enable clock
 
