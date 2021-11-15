@@ -8,11 +8,11 @@ The hardware is available in shared projects on PCBWay including the BOM, so you
 - [Master tinyK22 Board](https://www.pcbway.com/project/shareproject/MetaClockClock_Master_tinyK22.html)
 - [tinyK22 Board](https://www.pcbway.com/project/shareproject/TinyK22_V1_3.html), BOM and ordering instruction on [GitHub](https://github.com/ErichStyger/mcuoneclipse/tree/master/tinyK22/V1.3).
 
-# Wire connection between Motor and MCU board
+# Connection between Motor PCB and MCU PCB
 Because of an error in the layout, the B3-B4 and A3-A4 pins on the connector are swapped and not in the right order.
 With this, the motors are turning with some extra noise. This can be solved with a workaround:
 When wiring the Motor PCB with the MCU PCB, swap the x3-x4 pins in the cable, as shown in the image below.
-Do this for both connections (Motor 3o and Motor 2i)
+Do this for both connections (Motor 3o and Motor 2i).
 [[/images/Motor_Swap_Cables.png|Connection between Motor and MCU Board]]
 
 # Master
@@ -44,7 +44,7 @@ Below is the default connection of the pins. See the file `buttons_config.h` for
 
 The switch is used to set the time on the clock:
 - `RST`: enter change mode and disables clock. Cursor is on the minute (right-most digit)
-- `LFT': move cursor to the digit on the left, will wrap-around
+- `LFT`: move cursor to the digit on the left, will wrap-around
 - `RHT`: move cursor to the digit on the right, will wrap-around
 - `UP`: increase digit
 - `DWN`: decrease digit
