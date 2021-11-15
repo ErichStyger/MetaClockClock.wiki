@@ -4,7 +4,6 @@ A MetaClockClock is a set of individual analog 'clocks' which use their hands to
 The clock units can be freely arranged and combined for smaller or larger installation.
 [[/images/Temperature.jpg|Temperature display]]
 
-For the hardware details, see [Hardware page](Hardware).
 
 # Articles and Videos
 To get familiar with the project, have a look at the articles and videos below:
@@ -15,6 +14,14 @@ To get familiar with the project, have a look at the articles and videos below:
 - [MetaClockClock V4 for the Year 2021](https://mcuoneclipse.com/2021/01/01/metaclockclock-v4-for-the-year-2021/)
 - [MetaClockClock Build Instructions](https://mcuoneclipse.com/2021/03/13/metaclockclock-build-instructions/)
 
+# Hardware
+Please see the [Hardware page](Hardware) page for:
+- Ordering PCBs
+- Wiring connection between MCU and Motor board
+- Using LPC845-BRK as a master
+- Adding push buttons to change time/etc
+- Using hardware RTC (Realtime Clock)
+- Connecting to RS-485 with the Sparkfun breakout board
 
 # Firmware Projects
 The projects are using the NXP MCUXpresso IDE (Eclipse based, V11.2.0 or later) using the MCUXpresso SDK.
