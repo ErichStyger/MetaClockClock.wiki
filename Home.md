@@ -14,6 +14,9 @@ To get familiar with the project, have a look at the articles and videos below:
 - [MetaClockClock V4 for the Year 2021](https://mcuoneclipse.com/2021/01/01/metaclockclock-v4-for-the-year-2021/)
 - [MetaClockClock Build Instructions](https://mcuoneclipse.com/2021/03/13/metaclockclock-build-instructions/)
 
+[[/images/1946.jpg|60 clock version]]
+
+
 # Hardware
 Please see the [Hardware page](Hardware) page for:
 - Ordering PCBs
