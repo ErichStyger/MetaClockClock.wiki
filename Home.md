@@ -2,7 +2,6 @@ Welcome to the MetaClockClock wiki!
 
 A MetaClockClock is a set of individual analog 'clocks' which use their hands to display information or interesting animation patterns.
 The clock units can be freely arranged and combined for smaller or larger installation.
-[[/images/Temperature.jpg|Temperature display]]
 
 
 # Articles and Videos
