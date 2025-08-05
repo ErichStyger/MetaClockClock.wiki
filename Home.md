@@ -6,6 +6,7 @@ The clock units can be freely arranged and combined for smaller or larger instal
 
 # Articles and Videos
 To get familiar with the project, have a look at the articles and videos below:
+- [New MetaClockClock: Combining Art and Technology in Clocks](https://mcuoneclipse.com/2025/08/03/new-metaclockclock-combining-art-and-technology-in-clocks/)
 - [“60 Billion Lights”: 2400 RGB LEDs and 120 Stepper Motors hiding behind Canvas Art](https://mcuoneclipse.com/2020/05/24/60-billion-lights-2400-rgb-leds-and-120-stepper-motors-hiding-behind-canvas-art/)
 - [Behind the Canvas: Making of “60 Billion Lights”](https://mcuoneclipse.com/2020/06/07/behind-the-canvas-making-of-60-billion-lights/)
 - [New (round) Version](https://mcuoneclipse.com/2020/07/19/new-version/)
