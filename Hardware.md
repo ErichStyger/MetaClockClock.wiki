@@ -15,6 +15,8 @@ When wiring the Motor PCB with the MCU PCB, swap the x3-x4 pins in the cable, as
 Do this for both connections (Motor 3o and Motor 2i).
 [[/images/Motor_Swap_Cables.png|Connection between Motor and MCU Board]]
 
+Note: there is now a V1.3 of the motor PCB which has the pins swapped on the motor PCB, so you don't need to swap the cable wires.
+
 # Master
 You need a master to control all the clocks. It is possible to use the NXP LPC845-BRK with breadboard components, but this one will quickly run out of FLASH and RAM.
 The tinyK22 Master board is recommended as it has more FLASH and RAM. It is compatible with the NXP FRDM-K22F Board.
