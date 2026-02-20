@@ -28,7 +28,8 @@ See https://learn.adafruit.com/bluefruit-le-connect/ios-setup.
 To connect to the BLE module, start your mobile application.
 Connect to the `Adafruit Bluefruit LE`:
 
-[[/images/ble_text.png|BLE UART text]]
+[[/images/ble_connect.png|BLE Connect]]
+
 
 ## Modules
 From the available modules, the module `Controller` is used to contol the position of the hands. With `UART` you have a shell interface to the master. With the 'Color Picker' the color of the hands can be changed.
@@ -37,7 +38,9 @@ From the available modules, the module `Controller` is used to contol the positi
 
 ## Module Controller: Control Pad
 Select the `Controller` module, then choos `Control Pad`:
+
 [[/images/ble_controller_modules.png|BLE Controler Modules]]
+
 In the control pad, the button have the following meaning:
 - up: shell command `matrix hour 12`
 - down: shell command `matrix hour 6`
