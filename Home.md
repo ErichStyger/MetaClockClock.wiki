@@ -16,6 +16,8 @@ To get familiar with the project, have a look at the articles and videos below:
 
 [[/images/1946.jpg|60 clock version]]
 
+# BLE
+For Bluetooth-Low-Energy (BLE) connection, see [BlueFruit page](BlueFruit) page.
 
 # Hardware
 Please see the [Hardware page](Hardware) page for:
