@@ -17,12 +17,14 @@ Do this for both connections (Motor 3o and Motor 2i).
 
 Note: there is now a V1.3 of the motor PCB which has the pins swapped on the motor PCB, so you don't need to swap the cable wires in that case.
 
+The new V1.3 version is available on PCBWay: [[https://www.pcbway.com/project/shareproject/MetaClockClock_Motor_Board_Satellite_V1_3_c0fa3269.html]]
+
 # Master
 You need a master to control all the clocks. It is possible to use the NXP LPC845-BRK with breadboard components, but this one will quickly run out of FLASH and RAM.
 The tinyK22 Master board is recommended as it has more FLASH and RAM. It is compatible with the NXP FRDM-K22F Board.
 
 # Buttons
-There is optional support for push buttons. This allows to configure the system without USB or wireless connction.
+There is optional support for push buttons. This allows to configure the system without USB or wireless connection.
 
 # LPC845-BRK User Button
 On the LPC845-BRK there is a 'user button'. See white button on the image below:
